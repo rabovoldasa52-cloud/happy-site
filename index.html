@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Як стати щасливим</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(to bottom right, #ffe6f9, #e6f0ff, #fff0f5);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    header {
+      background-color: #ffb6c1;
+      padding: 30px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      color: #4b0082;
+      font-size: 2.8em;
+    }
+    button {
+      margin: 10px;
+      padding: 12px 20px;
+      font-size: 1.1em;
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #ff1493;
+    }
+    #content {
+      display: none;
+      max-width: 900px;
+      margin: 20px auto;
+      text-align: left;
+      background: #ffffffcc;
+      padding: 20px;
+      border-radius: 20px;
+      transition: opacity 1s ease-in-out;
+      opacity: 0;
+    }
+    #content.show {
+      display: block;
+      opacity: 1;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      background: #ffe4f0;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 12px;
+      transition: transform 0.3s;
+    }
+    ul li:hover {
+      transform: scale(1.02);
+    }
+    ul li strong {
+      color: #c71585;
+    }
+    footer {
+      margin-top: 30px;
+      padding: 20px;
+      background-color: #ffb6c1;
+      border-radius: 0 0 20px 20px;
+    }
+    .images img {
+      width: 120px;
+      margin: 10px;
+      border-radius: 10px;
+      animation: float 6s infinite alternate;
+    }
+    @keyframes float {
+      from { transform: translateY(0px); }
+      to { transform: translateY(20px); }
+    }
+    /* Пелюстки сакури */
+    .petal {
+      position: fixed;
+      width: 20px;
+      height: 20px;
+      background: pink;
+      border-radius: 50%;
+      animation: fall linear infinite;
+      opacity: 0.7;
+    }
+    @keyframes fall {
+      0% { transform: translateY(-10px) rotate(0deg); }
+      100% { transform: translateY(100vh) rotate(360deg); }
+    }
+    /* Слайдер */
+    .slider {
+      position: relative;
+      max-width: 600px;
+      margin: 20px auto;
+    }
+    .slides img {
+      width: 100%;
+      border-radius: 20px;
+    }
+    .quote {
+      font-style: italic;
+      margin: 15px 0;
+      color: #555;
+    }
+    .gallery img {
+      width: 150px;
+      margin: 10px;
+      border-radius: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Як стати щасливим</h1>
+    <p>Автор: Рябовол Дар’я Леонідівна</p>
+  </header>
+
+  <button onclick="showContent()">Жми, якщо став задаватися цим питанням частіше</button>
+  <button onclick="randomTip()">Випадкова порада</button>
+  <button onclick="startTest()">Міні‑тест «Наскільки ти щасливий?»</button>
+  <button onclick="shareSite()">Поділитися</button>
+
+  <div id="content">
+    <div class="images">
+      <img src="https://pngimg.com/uploads/sakura/sakura_PNG3.png" alt="Сакура">
+      <img src="https://pngimg.com/uploads/grass/grass_PNG108.png" alt="Травичка">
+      <img src="https://pngimg.com/uploads/sun/sun_PNG134.png" alt="Сонечко">
+      <img src="https://pngimg.com/uploads/cloud/cloud_PNG27.png" alt="Хмаринка">
+    </div>
+
+    <h2>10 порад для щасливого життя:</h2>
+    <ul id="tips">
+      <li><strong>1.</strong> Намагайтеся уникати надмірного використання гаджетів — краще насолоджуйтесь часом і природою.</li>
+      <li><strong>2.</strong> Вчіться бути собою та не прикидайтеся тим, ким ви не є.</li>
+      <li><strong>3.</strong> Інвестуйте у себе: книжки, вірші, пісні, навчання того, що вам подобається — це великий бонус для життя.</li>
+      <li><strong>4.</strong> Сприймайте критику адекватно — не витрачайте нерви на «ноу-неймів».</li>
+      <li><strong>5.</strong> Не дозволяйте іншим робити те, що вам не подобається, і навчіться твердо казати «ні».</li>
+      <li><strong>6.</strong> Даруйте собі гарний настрій будь-чим: купіть те, що хочете. Ви — найважливіше, що у вас є!</li>
+      <li><strong>7.</strong> Вивчайте іноземні мови, подорожуйте в інші країни та насолоджуйтесь новим досвідом.</li>
+      <li><strong>8.</strong> Якщо вами користуються чи зраджують — не терпіть цього. Зрадники зраджують власному вибору.</li>
+      <li><strong>9.</strong> Добро не завжди правильний вибір — іноді треба показати характер, щоб інші не користувалися вашою добротою.</li>
+      <li><strong>10.</strong> Доросле життя складне, але уявляйте себе головним героєм RPG-гри: проблеми — це лише квести.</li>
+    </ul>
+
+    <h2>Надихаючі цитати:</h2>
+    <p class="quote">«Щастя — це коли тебе розуміють.» — Конфуцій</p>
+    <p class="quote">«Секрет щастя — свобода, а секрет свободи — мужність.» — Перікл</p>
+
+    <h2>Фото‑галерея:</h2>
+    <div class="gallery">
+      <img src="https://pngimg.com/uploads/smile/smile_PNG61.png" alt="Смайлик">
+      <img src="https://pngimg.com/uploads/flower/flower_PNG102.png" alt="Квіти">
+      <img src="https://pngimg.com/uploads/mountain/mountain_PNG16.png" alt="Пейзаж">
+    </div>
+
+    <footer>
+      <p>Дякую за увагу та бажаю удачі!</p>
+      <p>© Рябовол Дар’я Леонідівна</p>
+    </footer>
+  </div>
+
+  <script>
+    function showContent() {
+      document.getElementById('content').classList.add('show');
+    }
+    function randomTip() {
+      let tips = document.querySelectorAll('#tips li');
+      let random = tips[Math.floor(Math.random() * tips.length)].innerText;
+      alert("Випадкова порада: " + random);
+    }
+    function startTest() {
+      let answer = prompt("Чи часто ви усміхаєтесь протягом дня? (так/ні)");
+      if(answer && answer.toLowerCase() === "так") {
+        alert("Ти на шляху до щастя!");
+      } else {
+        alert("Ти вже прокачаний герой, просто продовжуй!");
+      }
+    }
+    function shareSite() {
+      alert("Поділіться ц
